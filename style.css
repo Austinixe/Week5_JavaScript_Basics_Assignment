@@ -1,0 +1,89 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.6;
+  background: #f4f7fa;
+  color: #333;
+}
+
+/* Page Heading */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+/* Sections */
+section {
+  background: #ffffff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Sub-headings */
+h2 {
+  color: #34495e;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+input[type="number"], 
+input[type="text"] {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+  width: 200px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  background: #3498db;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+ul li {
+  background: #ecf0f1;
+  padding: 8px 12px;
+  margin: 5px 0;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+ul li:hover {
+  background: #d6eaf8;
+}
+
+/* Message Toggle */
+#message {
+  font-weight: bold;
+  margin-top: 10px;
+  color: #27ae60;
+}
+
+#message.hidden {
+  display: none;
+}
